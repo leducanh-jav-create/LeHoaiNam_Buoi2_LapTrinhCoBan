@@ -1,4 +1,4 @@
-// Le Duc Anh - MSV 2071020017
+// Le Hoai Nam - MSV 2071020138
 // Bai 3: Diem trung binh cua 5 bai kiem tra
 #include <iostream>
 #include <iomanip>
