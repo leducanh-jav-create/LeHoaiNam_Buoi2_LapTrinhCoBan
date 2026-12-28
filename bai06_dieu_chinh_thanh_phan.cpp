@@ -1,4 +1,4 @@
-// Le Duc Anh - MSV 2071020017
+// Le Hoai Nam - MSV 2071020138
 // Bai 6: Dieu chinh thanh phan lam banh
 #include <iostream>
 #include <iomanip>
