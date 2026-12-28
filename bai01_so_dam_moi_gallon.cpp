@@ -1,4 +1,4 @@
-// Le Duc Anh - MSV 2071020017
+// Le Hoai Nam - MSV 2071020138
 // Bai 1: So dam di duoc tren moi gallon xang
 #include <iostream>
 #include <iomanip>
